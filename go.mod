@@ -5,7 +5,7 @@ go 1.27.3
 tool go.uber.org/mock/mockgen
 
 require (
-	github.com/mark3labs/mcp-go v1.8.0
+	github.com/mark3labs/mcp-go v1.10.0
 	github.com/olekukonko/tablewriter v1.1.5
 	github.com/slack-go/slack v0.36.0
 	github.com/spf13/cobra v1.10.2
@@ -38,5 +38,6 @@ require (
 	golang.org/x/sync v0.16.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/time v0.14.0 // indirect
 	golang.org/x/tools v0.36.0 // indirect
 )
